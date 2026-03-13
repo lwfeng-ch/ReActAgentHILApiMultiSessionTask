@@ -1,0 +1,10 @@
+# 安装项目依赖
+langgraph==0.4.5
+langchain==0.3.25
+langchain-openai==0.3.17
+langgraph-checkpoint-postgres==2.0.21
+rich==14.0.0
+fastapi==0.115.12
+redis==6.2.0
+concurrent-log-handler==0.9.28
+celery==5.5.3
